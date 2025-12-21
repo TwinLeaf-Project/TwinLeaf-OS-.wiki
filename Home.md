@@ -8,4 +8,4 @@
 
 # 快速導航
 
-[發行版介紹]()
+[發行版介紹](https://github.com/gurastudiohk/TwinLeaf-OS-/wiki/TwinLeaf-OS)
