@@ -34,7 +34,9 @@ TwinLeaf OS Next （中文暫譯：進化版），TwinLeaf OS家族的技術旗�
 
 ### ALARM
 
-Arch Linux ARM 的簡稱，是Arch Linux 的ARM 電腦架構（如樹莓派）的移植版本，現階段適用於單版電腦，未來條件成熟時Arch Linux ARM可適用於市面上的ARM電腦（例如**高通驍龍X系列處理器**筆記本等）
+Arch Linux ARM 的簡稱，是Arch Linux 在 ARM 架構上的獨立移植版本。由 Kevin Mihelich 及其團隊於2009年創立，獲官方授權使用商標，提供與 x86_64 版本相同的滾動更新、Pacman 包管理等核心體驗。 當前定位：主要支持 樹莓派、Chromebook 等單板電腦/嵌入式設備（ARMv5 至 ARMv8-A）。
+
+
 
 
 # 社區與合作
