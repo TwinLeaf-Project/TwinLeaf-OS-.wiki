@@ -20,13 +20,21 @@ TwinLeaf OS 的首要原則，此用戶在其設備和數碼環境中擁有絕�
 
 TwinLeaf OS 的私隱標準，在系統設計上杜絕未經同意的資料收集，尤其是關鍵功能（例如自動化或Ai工具）默認本地運行，實現靜默守護。
 
-### 開箱即用的優雅
-
 
 # 產品及組件
 
+### TwinLeaf OS Next 
+
+TwinLeaf OS Next （中文暫譯：進化版），TwinLeaf OS家族的技術旗艦與未來探索版。
+
+基於Arch Linux 與 Hyprland ，採用最新組件，面向追求尖端體驗和高度定制的用戶
+
 
 # 技術與架構
+
+### ALARM
+
+Arch Linux ARM 的簡稱，是Arch Linux 的ARM 電腦架構（如樹莓派）的移植版本，現階段適用於單版電腦，未來條件成熟時Arch Linux ARM可適用於市面上的ARM電腦（例如**高通驍龍X系列處理器**筆記本等）
 
 
 # 社區與合作
