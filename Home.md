@@ -9,3 +9,5 @@
 # 快速導航
 
 [發行版介紹](https://github.com/gurastudiohk/TwinLeaf-OS-/wiki/TwinLeaf-OS)
+
+[獨有術語及知識](https://github.com/gurastudiohk/TwinLeaf-OS-/wiki/TwinLeaf-OS-%E7%8D%A8%E6%9C%89%E8%A1%93%E8%AA%9E%E5%8F%8A%E7%9F%A5%E8%AD%98)
