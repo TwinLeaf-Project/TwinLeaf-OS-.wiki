@@ -42,6 +42,16 @@ TwinLeaf OS Next （中文暫譯：進化版），TwinLeaf OS家族的技術旗�
 
 ALARM 為 Arch Linux ARM 的簡稱，是Arch Linux 在 ARM 架構上的獨立移植版本。由 Kevin Mihelich 及其團隊於2009年創立，獲官方授權使用商標，提供與 x86_64 版本相同的滾動更新、Pacman 包管理等核心體驗。 當前定位：主要支持 樹莓派、Chromebook 等單板電腦/嵌入式設備（ARMv5 至 ARMv8-A）。
 
+### 官方級/社群級/系統級
+
+TwinLeaf OS 關於系統維護的分級
+
+•**官方級** ： 英語： Official Level，即TwinLeaf OS 官方對於系統倉庫（軟件包等）、系統版本維護及涉及網上支援的級別，由博藝工作室 TwinLeaf OS 負責人及系統維護委員會（SMC，系統維護委）負責。
+
+•**社群級**： 英語：Community Level，即任何社群（包括TwinLeaf OS 及 博藝工作室）開發、升級及維護軟件（包），提供建議及推進系統進步。
+
+•**系統級**： 英語：System Level，TwinLeaf OS 想像中最為敏感區域，只有操作設備的當事人有權公開自己的行為記錄及系統詳情至有意交流、維護及修復問題的人。
+
 
 # 社區與合作
 
