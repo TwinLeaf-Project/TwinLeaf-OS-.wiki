@@ -20,6 +20,12 @@ TwinLeaf OS 的首要原則，此用戶在其設備和數碼環境中擁有絕�
 
 TwinLeaf OS 的私隱標準，在系統設計上杜絕未經同意的資料收集，尤其是關鍵功能（例如自動化或Ai工具）默認本地運行，實現靜默守護。
 
+### Fuchan （ふーちゃん）
+
+TwinLeaf OS 的官方吉祥物，同時為Fuchan 包管理器的吉祥物，象徵可愛及溫厚陪伴。
+
+
+
 
 # 產品及組件
 
@@ -27,7 +33,7 @@ TwinLeaf OS 的私隱標準，在系統設計上杜絕未經同意的資料收�
 
 TwinLeaf OS Next （中文暫譯：進化版），TwinLeaf OS家族的技術旗艦與未來探索版。
 
-基於Arch Linux 與 Hyprland ，採用最新組件，面向追求尖端體驗和高度定制的用戶
+基於Arch Linux 與 Hyprland ，採用最新或穩定組件，面向追求尖端體驗和高度定制的用戶，用戶可自由修改或更換組件。
 
 
 # 技術與架構
@@ -45,3 +51,6 @@ ALARM 為 Arch Linux ARM 的簡稱，是Arch Linux 在 ARM 架構上的獨立移
 
 博藝工作室現時為TwinLeaf OS 的策劃機構，由博藝工作室創辦人暨行政總裁博藝絆愛負責該項目。
 
+### 系統維護委員會
+
+系統維護委員會（英語：System Maintenance Committee，簡稱：SMC），由博藝工作室召集組織的 GitHub 委員會，負責官方級（例如Fuchan包倉庫）的包管理及履行原則（自由及私隱）。
