@@ -22,7 +22,7 @@ TwinLeaf OS 的私隱標準，在系統設計上杜絕未經同意的資料收�
 
 ### Fuchan （ふーちゃん）
 
-TwinLeaf OS 的官方吉祥物，同時為Fuchan 包管理器的吉祥物，象徵可愛及溫厚陪伴。
+TwinLeaf OS 的官方吉祥物。
 
 
 
