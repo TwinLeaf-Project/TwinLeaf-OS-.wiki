@@ -29,22 +29,28 @@ TwinLeaf OS 的官方吉祥物，同時為Fuchan 包管理器的吉祥物，象�
 
 # 產品及組件
 
-### TwinLeaf OS Next 
+### TwinLeaf OS Next
 
 TwinLeaf OS Next （中文暫譯：進化版），TwinLeaf OS家族的技術旗艦與未來探索版。
 
-基於Arch Linux 與 Hyprland ，採用最新或穩定組件，面向追求尖端體驗和高度定制的用戶，用戶可自由修改或更換組件。
+基於Fedora Linux 與 Hyprland ，採用最新或穩定組件，面向追求尖端體驗和高度定制的用戶，用戶可自由修改或更換組件。
 
 
 # 技術與架構
 
-### ALARM
+### Fedora Remix 
 
-ALARM 為 Arch Linux ARM 的簡稱，是Arch Linux 在 ARM 架構上的獨立移植版本。由 Kevin Mihelich 及其團隊於2009年創立，獲官方授權使用商標，提供與 x86_64 版本相同的滾動更新、Pacman 包管理等核心功能。 
+**Fedora Remix** 是 Fedora Project（Fedora Linux 的管理機構）為社群衍生發行版提供的官方品牌選項。  
+它允許基於 Fedora Linux 構建的第三方發行版以「Remix」形式標識自身，從而明確表示系統源自 Fedora，但並非 Fedora 官方版本。
 
-當前定位：主要支持 樹莓派、Chromebook 等單板電腦/嵌入式設備（支援ARMv5 至 ARMv8-A 架構）。
+使用 Fedora Remix 品牌代表對 Fedora 商標的尊重與遵守，同時保留衍生項目的獨立身份與自訂特色。
 
-隨著桌面（筆記本）市場掀起ARM熱潮，TwinLeaf OS 將繼續留意Linux on ARM （特別是ALARM的新ARM架構的支援）的動向，合適時機時將啟動移植計劃，提供消費級的另類選擇。
+著名例子：  
+**Asahi Linux**（中文暫譯：旭日 Linux），專門為蘋果 Apple Silicon 晶片提供 Linux 解決方案。其技術旗艦版本採用 Fedora Linux 為基底，因此官方命名為 **Fedora Asahi Remix**。
+
+博藝工作室同樣出於對 Fedora 社群與專案的尊重，在 TwinLeaf OS Next 的品牌上加入「Fedora Remix」標識，以清楚表明系統基底來自 Fedora，並區別於官方 Fedora 發行版。
+
+這不僅是對 Fedora 商標指引的遵循，更是對開源精神中「透明與致敬」的實踐。
 
 ### 官方級/社群級/系統級
 
