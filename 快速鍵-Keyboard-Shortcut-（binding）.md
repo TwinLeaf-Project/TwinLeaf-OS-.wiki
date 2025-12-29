@@ -7,11 +7,11 @@ TwinLeaf OS 的系統快捷鍵現時有三個，涵蓋終端（指令區，Xfce4
 
 ## 列表（不長盡）
 
-**Super+Q**：啟動終端（指令區，Xfce4-Terminal）
+**Super+Q**：啟動終端（指令區，使用系統未知）
 
 **Super+R**：啟動應用啟動器（rofi）
 
-**Super+E**：啟動檔案管理器（thunar）
+**Super+E**：啟動檔案管理器（未知軟件）
 
 **提示：Super鍵相當於Windows系電腦的Windows鍵**
 
