@@ -92,6 +92,28 @@ TwinLeaf OS 關於系統維護的分級
 
 TwinLeaf OS 官方及社群永遠不會要求用戶提供完整整個系統或提供個人身分證明文件。
 
+### SELinux（Security-Enhanced Linux）
+
+**SELinux**（中文：安全增強型 Linux）是由紅帽公司主導、美國國家安全局早期參與設計的 Linux 核心安全子系統。它透過 **強制存取控制（Mandatory Access Control，MAC）** 機制，嚴格限制程式與進程的權限，即使系統被入侵或惡意軟件感染，也能大幅降低破壞範圍。
+
+簡單來說，SELinux 不會讓任何程式「為所欲為」——它會預先定義每個程式「允許做什麼、不允許做什麼」，從根源防止惡意行為擴散。
+
+SELinux 現時已廣泛應用於：
+- Red Hat Enterprise Linux（RHEL）
+- CentOS、Rocky Linux 等企業級發行版
+- Fedora（預設啟用）
+- Android（Google 用它保護系統核心）
+
+**TwinLeaf OS Next 與 SELinux 的關係**  
+
+由於我們以 Fedora Linux 作為基底， **SELinux 已預設啟用並處於 Enforcing（強制）模式** 。  
+
+這意味著從您開機的那一刻起，系統就自動受到這層強大的安全保護——無需額外設定，也不會影響日常使用（Fedora 已將 SELinux 調校得非常成熟）。
+
+我們在 TwinLeaf OS Next 中不會關閉或弱化 SELinux，而是完全信任並借力這項技術，與 Fedora 社群共同守護您的系統安全與私隱。
+
+這份靜默而堅定的保護，正是我們「從根源保障私隱」承諾的重要一環。
+
 
 # 社區與合作
 
