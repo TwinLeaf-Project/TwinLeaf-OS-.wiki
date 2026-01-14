@@ -26,7 +26,6 @@ TwinLeaf OS 的官方吉祥物。
 
 
 
-
 # 產品及組件
 
 ### TwinLeaf OS Next
