@@ -50,7 +50,7 @@ TwinLeaf OS 的官方吉祥物。
 
 TwinLeaf OS Next （中文暫譯：進化版），TwinLeaf OS家族的技術旗艦與未來探索版。
 
-基於Fedora Linux 與 Hyprland ，採用最新或穩定組件，面向追求尖端體驗和高度定制的用戶，用戶可自由修改或更換組件。
+基於Fedora Linux 與 COSMIC，採用最新或穩定組件，面向所有需求的用戶，用戶可自由修改或更換組件。
 
 
 # 技術與架構
