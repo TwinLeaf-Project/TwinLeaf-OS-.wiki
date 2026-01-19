@@ -69,21 +69,20 @@ TwinLeaf OS Next （中文暫譯：進化版），TwinLeaf OS家族的技術旗�
 
 這不僅是對 Fedora 商標指引的遵循，更是對開源精神中「透明與致敬」的實踐。
 
-### Hyprland （TwinLeaf UI 基底）
+### COSMIC （TwinLeaf UI 基礎）
 
-Hyprland 是 Linux 界最受歡迎的 Wayland 合成器（compositor），以極致性能、流暢動畫與高度可定制化著稱。
+COSMIC（英文全稱：Computer Operating System Main Interface Components，即「電腦作業系統主介面元件」）是由美國 **Linux 消費級電腦製造商 System76** 開發的開源桌面環境，全面採用 **Rust** 語言打造。
 
-純 Hyprland 初始狀態通常為黑屏，因為它僅提供核心窗口管理，壁紙、任務欄、啟動器等需用戶自行安裝與配置。這帶來無限自由，但對新手門檻較高。
+COSMIC 從頭到尾以 Rust 為核心，極大提升了內存安全與穩定性，避免了傳統 C/C++ 桌面環境常見的崩潰與漏洞風險。它基於 Wayland 協議，提供現代化、流暢的桌面體驗，同時支援浮動與平鋪窗口模式（可自由切換），非常適合從 Windows 轉移的用戶。
 
-TwinLeaf UI 是博藝工作室基於 Hyprland 深度定制的桌面介面。
+**TwinLeaf OS Next 與 COSMIC 的關係**
 
-我們預先完成所有必要配置，讓用戶安裝後即可開箱即用，無需手動逐步搭建。
+**TwinLeaf OS Next** 決定以 COSMIC 作為第一版的核心桌面環境，取代原本計劃的 Hyprland。這一轉變源於博藝工作室對學習曲線、長期維護與穩定性的深思熟慮：
 
-同時，完全保留 Hyprland 的模組化特性——用戶可隨時修改、替換或移除任何部分，甚至完全剷除 TwinLeaf UI，自行重建桌面環境。
+- Rust 語言讓 COSMIC 的核心更安全、更易維護，減輕了極大部分的開發負擔（無需每天 debug C++ 記憶體問題）。
 
-這正是 TwinLeaf OS Next 的設計理念：
+- COSMIC 的模組化設計（面板、設定中心、應用皆可拆卸與自訂）高度符合用戶主權原則——您可以隨意修改、替換或重建環境，真正讓系統歸屬於自己。
 
-* 在極致自由與開箱即用之間，為每位用戶找到最適合的平衡。
 
 ### 官方級/社群級/系統級
 
