@@ -8,10 +8,11 @@ TwinLeaf OS 是博藝工作室開發的Fedora Remix ，專注於私隱保護、�
 
 ## TwinLeaf OS Next 系列
 
-- **TwinLeaf OS Next 2026 Sailor** 
+### **TwinLeaf OS Next 2026 Sailor** 
   
-預計 2026 年 6–8 月  
-  代號意義：Sailor（水手），靈感來自 nicamoq 2013 年出道時的經典水手服造型（ニーソ協會(KneeSocks_JP)活動等），象徵航程的正式起錨與勇敢出發。  
+預計 2026 年 6–8 月發布  
+
+代號意義：Sailor（水手），靈感來自 nicamoq 2013 年出道時的經典水手服造型（ニーソ協會(KneeSocks_JP)活動等），象徵航程的正式起錨與勇敢出發。  
 
   基底：Fedora 44  
 
