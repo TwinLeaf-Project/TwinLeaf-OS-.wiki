@@ -77,7 +77,7 @@ COSMIC 從頭到尾以 Rust 為核心，極大提升了內存安全與穩定性�
 
 **TwinLeaf OS Next 與 COSMIC 的關係**
 
-**TwinLeaf OS Next** 決定以 COSMIC 作為第二版（TwinLeaf OS Next 2）的核心桌面環境，取代原本計劃的 Hyprland及或取締KDE Plasma 6。 這一轉變源於博藝工作室對學習曲線、長期維護與穩定性的深思熟慮：
+**TwinLeaf OS Next** 決定以 COSMIC 作為第二版（TwinLeaf OS Next 2027）的核心桌面環境，取代原本計劃的 Hyprland及或取締KDE Plasma 6。 這一轉變源於博藝工作室對學習曲線、長期維護與穩定性的深思熟慮：
 
 - Rust 語言讓 COSMIC 的核心更安全、更易維護，減輕了極大部分的開發負擔（無需每天 debug C++ 記憶體問題）。
 
