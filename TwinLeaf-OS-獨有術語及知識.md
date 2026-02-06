@@ -50,7 +50,7 @@ TwinLeaf OS 的官方吉祥物。
 
 TwinLeaf OS Next （中文暫譯：進化版），TwinLeaf OS家族的技術旗艦與未來探索版。
 
-基於Fedora Linux 與 COSMIC，採用最新或穩定組件，面向所有需求的用戶，用戶可自由修改或更換組件。
+基於Fedora Linux 與 Wayland系桌面環境，採用最新或穩定組件，面向所有需求的用戶，用戶可自由修改或更換組件。
 
 
 # 技術與架構
@@ -85,7 +85,7 @@ COSMIC 從頭到尾以 Rust 為核心，極大提升了內存安全與穩定性�
 
 TwinLeaf OS Next 將會在不久將來採用COSMIC（大約2027-28年度發布第二版），並根據香港本地化需要進行改造，以符合香港用戶所需。
 
-### KDE Plasma （TwinLeaf OS 2026 默認桌面）
+### KDE Plasma （ TwinLeaf OS Next 2026 Sailor 默認桌面）
 
 **KDE Plasma 6** 是由 KDE 組織開發的第六代 Plasma 桌面環境系列，以高品質、可靠、易用著稱，已被全球多家權威機構、企業與教育單位廣泛採用（如美國太空總署、CERN、Valve 等）。
 
