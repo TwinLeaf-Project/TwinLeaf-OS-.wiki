@@ -22,7 +22,7 @@ TwinLeaf OS 是博藝工作室開發的Fedora Remix ，專注於私隱保護、�
 
 - 藍粉溫柔主題（中置任務欄、圓角、漸層）
 
-- 預設 fcitx5-rime 粵拼輸入法
+- 預設 fcitx5 漢語拼音（普通話）、速成輸入法
 
 - Steam Flatpak 預裝 + Proton 遊戲測試
 
