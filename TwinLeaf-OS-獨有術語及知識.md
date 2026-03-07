@@ -46,28 +46,12 @@ TwinLeaf OS 的官方吉祥物。
 
 # 產品及組件
 
-### TwinLeaf OS Next
+### TwinLeaf OS Workstation 
 
-TwinLeaf OS Next （中文暫譯：進化版），TwinLeaf OS家族的技術旗艦與未來探索版。
-
-基於Fedora Linux 與 Wayland系桌面環境，採用最新或穩定組件，面向所有需求的用戶，用戶可自由修改或更換組件。
+博藝工作室旗艦桌面系統，基於成熟技術，並根據港人需要定制。
 
 
 # 技術與架構
-
-### Fedora Remix 
-
-**Fedora Remix** 是 Fedora Project（Fedora Linux 的管理機構）為社群衍生發行版提供的官方品牌選項。  
-它允許基於 Fedora Linux 構建的第三方發行版以「Remix」形式標識自身，從而明確表示系統源自 Fedora，但並非 Fedora 官方版本。
-
-使用 Fedora Remix 品牌代表對 Fedora 商標的尊重與遵守，同時保留衍生項目的獨立身份與自訂特色。
-
-著名例子：  
-**Asahi Linux**（中文暫譯：旭日 Linux），專門為蘋果 Apple Silicon 晶片提供 Linux 解決方案。其技術旗艦版本採用 Fedora Linux 為基底，因此官方命名為 **Fedora Asahi Remix**。
-
-博藝工作室同樣出於對 Fedora 社群與專案的尊重，在 TwinLeaf OS Next 的品牌上加入「Fedora Remix」標識，以清楚表明系統基底來自 Fedora，並區別於官方 Fedora 發行版。
-
-這不僅是對 Fedora 商標指引的遵循，更是對開源精神中「透明與致敬」的實踐。
 
 ### COSMIC （TwinLeaf UI 基礎）
 
@@ -77,26 +61,22 @@ COSMIC 從頭到尾以 Rust 為核心，極大提升了內存安全與穩定性�
 
 **TwinLeaf OS Next 與 COSMIC 的關係**
 
-**TwinLeaf OS Next** 決定以 COSMIC 作為第二版（TwinLeaf OS Next 2027）的核心桌面環境，取代原本計劃的 Hyprland及或取締KDE Plasma 6。 這一轉變源於博藝工作室對學習曲線、長期維護與穩定性的深思熟慮：
+**TwinLeaf OS** 決定以 COSMIC 作為未來技術旗艦版的核心桌面環境，取代原本計劃的 Hyprland（C++ Wayland系平鋪式界面）。 這一轉變源於博藝工作室對學習曲線、長期維護與穩定性的深思熟慮：
 
 - Rust 語言讓 COSMIC 的核心更安全、更易維護，減輕了極大部分的開發負擔（無需每天 debug C++ 記憶體問題）。
 
 - COSMIC 的模組化設計（面板、設定中心、應用皆可拆卸與自訂）高度符合用戶主權原則——您可以隨意修改、替換或重建環境，真正讓系統歸屬於自己。
 
-TwinLeaf OS Next 將會在不久將來採用COSMIC（大約2027-28年度發布第二版），並根據香港本地化需要進行改造，以符合香港用戶所需。
-
-### KDE Plasma （ TwinLeaf OS Next 2026 Sailor 默認桌面）
+### KDE Plasma （ TwinLeaf OS Workstation 默認桌面）
 
 **KDE Plasma 6** 是由 KDE 組織開發的第六代 Plasma 桌面環境系列，以高品質、可靠、易用著稱，已被全球多家權威機構、企業與教育單位廣泛採用（如美國太空總署、CERN、Valve 等）。
 
-為了確保 TwinLeaf OS 第一版穩定、可靠，並讓用戶能快速上手，我們選擇 **KDE Plasma 6** 作為默認桌面環境（即開機後的電腦介面）。這並非代表我們永遠綁定此環境，而是基於現階段的實際需求與長期發展考量所做的決定。
+為了確保 TwinLeaf OS 第一版穩定、可靠，並讓用戶能快速上手，我們選擇 **KDE Plasma 6** 作為默認桌面環境（即開機後的電腦介面）。
 
 在 TwinLeaf OS 中，KDE Plasma 6 會經過深度本地化改造，包括：
 - 預設 fcitx5-rime/Ibus 輸入法（包含速成及漢語拼音）
 - 類原子化回滾機制（btrfs snapshots + Timeshift）
-- 靜默私隱保護（預設禁用 telemetry）
-
-未來版本（例如 TwinLeaf OS 2027 或分支）將持續評估其他桌面環境（如 COSMIC、Budgie 等）的成熟度與適合度，我們會根據用戶反饋、技術發展與項目願景，選擇最適合的介面。
+- 靜默私隱保護（預設禁用 telemetry，閹割KDE遙距通報故障）
 
 
 ### 官方級/社群級/系統級
@@ -138,29 +118,6 @@ TwinLeaf OS 關於系統維護的分級
 用戶報告問題時，我們無需要求你把整個系統的檔案給予我們修改，只需自己截圖或提供您認為有需要提供的檔案給我們即可。
 
 TwinLeaf OS 官方及社群永遠不會要求用戶提供完整整個系統或提供個人身分證明文件。
-
-### SELinux（Security-Enhanced Linux）
-
-**SELinux**（中文：安全增強型 Linux）是由紅帽公司主導、美國國家安全局早期參與設計的 Linux 核心安全子系統。它透過 **強制存取控制（Mandatory Access Control，MAC）** 機制，嚴格限制程式與進程的權限，即使系統被入侵或惡意軟件感染，也能大幅降低破壞範圍。
-
-簡單來說，SELinux 不會讓任何程式「為所欲為」——它會預先定義每個程式「允許做什麼、不允許做什麼」，從根源防止惡意行為擴散。
-
-SELinux 現時已廣泛應用於：
-- Red Hat Enterprise Linux（RHEL）
-- CentOS、Rocky Linux 等企業級發行版
-- Fedora（預設啟用）
-- Android（Google 用它保護系統核心）
-
-**TwinLeaf OS Next 與 SELinux 的關係**  
-
-由於我們以 Fedora Linux 作為基底， **SELinux 已預設啟用並處於 Enforcing（強制）模式** 。  
-
-這意味著從您開機的那一刻起，系統就自動受到這層強大的安全保護——無需額外設定，也不會影響日常使用（Fedora 已將 SELinux 調校得非常成熟）。
-
-我們在 TwinLeaf OS Next 中不會關閉或弱化 SELinux，而是完全信任並借力這項技術，與 Fedora 社群共同守護您的系統安全與私隱。
-
-這份靜默而堅定的保護，正是我們「從根源保障私隱」承諾的重要一環。
-
 
 # 社區與合作
 
