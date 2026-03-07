@@ -48,7 +48,11 @@ TwinLeaf OS 的官方吉祥物。
 
 ### TwinLeaf OS Workstation 
 
-博藝工作室旗艦桌面系統，基於成熟技術，並根據港人需要定制。
+博藝工作室旗艦桌面系統，基於成熟技術，並根據港人需要定制，由於該系統不會頻密更新，加上受社群的嚴密監督，用戶需要自行搶修系統機會率相對低，更合適不想佔用時間修復系統的人。
+
+### TwinLeaf OS Future 
+
+博藝工作室的技術旗艦桌面系統，根據開發概念主題及未來構思，以概念認證（POC，Proof of Concept）方式不定期發布，由於這是博藝工作室與社群的未來探索，我們不能保證能長期日常使用，用戶或需具備一定知識，並避免直接用作日常使用。
 
 
 # 技術與架構
@@ -59,7 +63,7 @@ COSMIC（英文全稱：Computer Operating System Main Interface Components，�
 
 COSMIC 從頭到尾以 Rust 為核心，極大提升了內存安全與穩定性，避免了傳統 C/C++ 桌面環境常見的崩潰與漏洞風險。它基於 Wayland 協議，提供現代化、流暢的桌面體驗，同時支援浮動與平鋪窗口模式（可自由切換），非常適合從 Windows 轉移的用戶。
 
-**TwinLeaf OS Next 與 COSMIC 的關係**
+**TwinLeaf OS Future 與 COSMIC 的關係**
 
 **TwinLeaf OS** 決定以 COSMIC 作為未來技術旗艦版的核心桌面環境，取代原本計劃的 Hyprland（C++ Wayland系平鋪式界面）。 這一轉變源於博藝工作室對學習曲線、長期維護與穩定性的深思熟慮：
 
