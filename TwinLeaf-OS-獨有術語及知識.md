@@ -57,19 +57,19 @@ TwinLeaf OS 的官方吉祥物。
 
 # 技術與架構
 
-### COSMIC （TwinLeaf UI 基礎）
+### Rust系界面
 
-COSMIC（英文全稱：Computer Operating System Main Interface Components，即「電腦作業系統主介面元件」）是由美國 **Linux 消費級電腦製造商 System76** 開發的開源桌面環境，全面採用 **Rust** 語言打造。
+Rust系界面，一般是指採用 Iced （類UNIX的Rust語言電腦介面協議，官方介紹為跨平台GUI資料庫），完整或需要自行搭建部分層面的桌面環境（Desktop Environment）。
 
-COSMIC 從頭到尾以 Rust 為核心，極大提升了內存安全與穩定性，避免了傳統 C/C++ 桌面環境常見的崩潰與漏洞風險。它基於 Wayland 協議，提供現代化、流暢的桌面體驗，同時支援浮動與平鋪窗口模式（可自由切換），非常適合從 Windows 轉移的用戶。
+TwinLeaf OS Future 預計加入的Rust 桌面環境：
 
-**TwinLeaf OS Future 與 COSMIC 的關係**
+* COSMIC（由美國消費級Linux電腦廠商自行開發的介面系統，現官方採用於自家的Pop OS）
 
-**TwinLeaf OS** 決定以 COSMIC 作為未來技術旗艦版的核心桌面環境，取代原本計劃的 Hyprland（C++ Wayland系平鋪式界面）。 這一轉變源於博藝工作室對學習曲線、長期維護與穩定性的深思熟慮：
+* Niri （平鋪式Rust 語言桌面環境，類似Hyprland做法，最初環境可能一片空白（只有終端機）
 
-- Rust 語言讓 COSMIC 的核心更安全、更易維護，減輕了極大部分的開發負擔（無需每天 debug C++ 記憶體問題）。
+以上Rust 系桌面環境面向未來，然而現在的情況並非完全適合普通用戶，同時，部分桌面環境不適合多用戶情節（例如家庭電腦，一人一個帳戶），這是因為相關技術或設計以「一個人自己使用的電腦」為基礎。
 
-- COSMIC 的模組化設計（面板、設定中心、應用皆可拆卸與自訂）高度符合用戶主權原則——您可以隨意修改、替換或重建環境，真正讓系統歸屬於自己。
+如以上介面符合我們的要求，將會帶入至正式的Workstation 版本，成為標配或附加選項。
 
 ### KDE Plasma （ TwinLeaf OS Workstation 默認桌面）
 
