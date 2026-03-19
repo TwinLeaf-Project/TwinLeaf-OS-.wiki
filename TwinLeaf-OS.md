@@ -13,7 +13,7 @@
 ## 📋 快速概覽
 
 |項目|內容| 
-|------|-----|
+|-----|----|
 |開發者|博藝工作室（Benmak Workshop）— 一人獨立開發|
 |首次發布|預計 2026 年第四季（Sailor Beta）|
 |基底發行版|Debian Testing（Workstation 版）／ Arch Linux（Future 版）|
