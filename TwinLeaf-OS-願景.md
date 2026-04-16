@@ -32,6 +32,6 @@ TwinLeaf OS 2030 戰略，正是在這一背景下制定。
 
 目標：
 
-* 2030年起，TwinLeaf OS 可以改用GLFS（從零開始搭建遊戲Linux）核心構建。
+* 2030年起，TwinLeaf OS 可以改用GLFS（Gaming Linux From Scratch，從零開始搭建遊戲Linux）核心構建。
 
 * 脫離美國Debian，與Deepin一樣成為根社群。
