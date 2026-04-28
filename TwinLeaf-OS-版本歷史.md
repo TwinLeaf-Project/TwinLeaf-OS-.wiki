@@ -10,4 +10,6 @@ TwinLeaf OS 是博藝工作室開發的Linux桌面 ，專注於私隱保護、�
 
 基底：Debian Testing 
 
+版本號：26.01（又稱2026.1）
+
 桌面環境：KDE Plasma 6 
