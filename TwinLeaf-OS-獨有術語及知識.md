@@ -149,19 +149,15 @@ AI PC Ready 是 TwinLeaf OS 重要的發展方向與標誌。
 
 現在TwinLeaf OS 的 AI PC 認證平台：
 
-- 型號：Lenovo IdeaPad Slim3 (2025)
-
-- 處理器：AMD Ryzen 7 8840HS (8C16T)
-
-- 核顯（顯示） Radeon 780M (RDNA 3)
-
-- 螢幕： 16 吋 16:10 (1920×1200)
-
-- 記憶體：16GB LPDDR5 （8GB（焊接）+8GB（可更換），最多可升級至24GB）
-
-- 儲存： 512GB PCIe 4.0 SSD
-
-- 耐用度： MIL-STD-810H 美軍軍規測試
+|項目|規格|
+|------|------|
+|型號|Lenovo IdeaPad Slim3 (2025)|
+|處理器|AMD Ryzen 7 8840HS (8C16T)|
+|核顯|Radeon 780M (RDNA 3)|
+|螢幕|16 吋 16:10 (1920×1200)|
+|記憶體|16GB LPDDR5 （8GB（焊接）+8GB（可更換），最多可升級至24GB）|
+|儲存|512GB PCIe 4.0 SSD|
+|耐用度|MIL-STD-810H 美國國防部軍規測試|
 
 # 社區與合作
 
