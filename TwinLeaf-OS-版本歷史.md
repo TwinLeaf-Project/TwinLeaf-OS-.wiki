@@ -6,7 +6,7 @@ TwinLeaf OS 是博藝工作室開發的Linux桌面 ，專注於私隱保護、�
 
 此畫面時介紹我們即將發布或已發布的版本資訊，也可參閱Release了解更多。
 
-## TwinLeaf OS Workstation "Sailor"
+## TwinLeaf OS Workstation "Sailor （已作廢）"
 
 基底：Debian Testing 
 
